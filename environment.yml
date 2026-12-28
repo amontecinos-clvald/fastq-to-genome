@@ -1,0 +1,8 @@
+name: fastq-to-genome
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - spades=3.15.5
+  - flye=2.9.5

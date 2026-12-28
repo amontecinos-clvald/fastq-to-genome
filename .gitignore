@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+results/
+resultados/
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bcf
+*.vcf.gz
+*.log
+!validation/unit_tests.log

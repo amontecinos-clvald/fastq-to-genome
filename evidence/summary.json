@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "status": "PASS",
+  "metrics": {
+    "sequences": 1,
+    "total_bp": 40000,
+    "largest_bp": 40000,
+    "N50": 40000,
+    "L50": 1,
+    "N90": 40000,
+    "L90": 1,
+    "GC_pct_of_ACGT": 49.9825,
+    "N_pct": 0.0,
+    "ambiguous_non_N_bp": 0,
+    "sequences_ge_1000bp": 1,
+    "NG50": 40000,
+    "LG50": 1,
+    "assembly_to_expected_size_ratio": 1.0
+  },
+  "input_sha256": "6fb9e414ed00b8846522339525bdeb313ea4eae53ec2d3fa4621059936e743fa"
+}
